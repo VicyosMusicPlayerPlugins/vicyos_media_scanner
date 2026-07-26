@@ -4,9 +4,8 @@ plugins {
 }
 
 android {
-    namespace 'com.codexlogs.media_scanner'
-
-    compileSdkVersion 36
+    namespace = "com.codexlogs.media_scanner"
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 16
@@ -16,7 +15,6 @@ android {
         sourceCompatibility = JavaVersion.VERSION_1_8
         targetCompatibility = JavaVersion.VERSION_1_8
     }
-
 }
 
 
